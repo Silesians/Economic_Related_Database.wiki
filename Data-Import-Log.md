@@ -10,4 +10,4 @@
 |  Database Name  |      File Name      |
 |-----------------|---------------------|
 | Data_Warehouse  | holder-data.csv     |
-| Data_Warehouse  | requestor_data.csv  |
+| Data_Warehouse  | requestor-data.csv  |
