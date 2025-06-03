@@ -1,6 +1,6 @@
 Welcome to the Holder-Requestor-Data wiki!
 
-## Introduction to Dataset:
+## 1. Introduction to Dataset:
 
 The Master Account and Services Database provides comprehensive, searchable information on which financial institutions have or have requested access to Federal Reserve Bank financial services.
 
@@ -13,7 +13,7 @@ The [Existing Access database](https://www.federalreserve.gov/paymentsystems/mas
 The [Access Requests database](https://www.federalreserve.gov/paymentsystems/master-account-and-services-database-access-requests.htm) consists of financial institutions that have requested access to Reserve Bank financial services after December 23, 2022 (or that had submitted an access request that was pending on December 23, 2022), along with the status of these requests. These institutions either are seeking their own Reserve Bank master account or intend to access Reserve Bank financial services by settling transactions in the master account of another depository institution.
 The Federal Reserve Board will update the Database on a quarterly basis.
 
-## Datasets:
+## 2. Datasets:
 
 - [Data Dictionary](./Data_Dictionary)
 - [holder-data](./Holder‐Dataset)
