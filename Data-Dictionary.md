@@ -2,14 +2,14 @@
 
 ## Holder Data
 
-| Field Name                | Description                                | Data Type | Example Values      |
-|---------------------------|--------------------------------------------|-----------|---------------------|
-| Institution Name          | Unique identifier for each bank            | TXT       | 101, 102, 103       |
-| Data Access Effective     | Name of the bank                           | TXT       | Bank A, Bank B      |
-| Federal Deposit Insurance | Current status of access                   | TXT       | Active, Pending     |
-| City                      | Geographical location of the bank          | TXT       | New York, California|
-| State                     |                                            | TXT       |                     |
-| Reserve Bank District.    |                                            | TXT       |                     |
+| Field Name                | Description                                | Data Type | Example Values        |
+|---------------------------|--------------------------------------------|-----------|-----------------------|
+| Institution Name          | Name of the bank                           | TXT       | Bank1, Bank2          |
+| Data Access Effective     | Date of Access Begin                       | TXT       | MM/DD/YYYY            |
+| Federal Deposit Insurance | Deposit Insured by FDIC or NCUA            | TXT       | FDIC, NCUA            |
+| City                      | Geographical location of the bank          | TXT       | New York, Los Angeles |
+| State                     | Geographical location of the bank          | TXT       | NJ, OH                |
+| Reserve Bank District.    | District that institution access           | TXT       | Chicago, New York     |
 
 ## Requestor Data
 
