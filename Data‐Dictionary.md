@@ -11,6 +11,8 @@
 | State                     | Geographical location of the bank          | TXT       | NJ, OH                |
 | Reserve Bank District     | District that institution access           | TXT       | Chicago, New York     |
 
+https://github.com/Silesians/Holder-Requestor-Data/blob/main/holder-data-dictionary.csv
+
 ## Requestor Data
 
 | Field Name                   | Description                                                 |  Data Type  | Example Values         |
@@ -23,4 +25,6 @@
 | Access Request Tier(Initial) | Classification of requestor under Account Access Guidlines  | TXT         | Tier 1, Tier 2, Tier 3 |
 | City                         | Geographical location of the bank                           | TXT         | New York, Los Angeles  |
 | State                        | Geographical location of the bank                           | TXT         | NJ, OH                 |
-| Reserve Bank District        | District that institution access                            | TXT         | Chicago, New York      |   
+| Reserve Bank District        | District that institution access                            | TXT         | Chicago, New York      | 
+
+https://github.com/Silesians/Holder-Requestor-Data/blob/main/requestor-data-dictionary.csv  
