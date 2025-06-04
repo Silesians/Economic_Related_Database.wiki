@@ -15,8 +15,15 @@ The Federal Reserve Board will update the Database on a quarterly basis.
 
 ## 2. Datasets:
 
+For Each Dataset's data elements: <br>
 - [Data-Dictionary](./Data‐Dictionary)
+
+For Data Update Log: <br>
 - [Data‐Import‐Log](./Data‐Import‐Log)
+
+Dataset 1: holder-data <br>
 - [holder-data](./Holder‐Dataset)
+
+Dataset 2: requestor-data <br>
 - [requestor-data](./Requestor-Dataset)
 
