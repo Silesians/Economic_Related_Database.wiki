@@ -12,7 +12,7 @@
 | Reserve Bank District     | District that institution access           | TXT       | Chicago, New York     |
 
 Holder Data Dictionary Table: <br>
-https://github.com/Silesians/Holder-Requestor-Data/blob/main/holder-data-dictionary.csv
+(https://github.com/Silesians/Holder-Requestor-Data/blob/main/holder-data-dictionary.csv)
 
 ## Requestor Data
 
@@ -29,4 +29,4 @@ https://github.com/Silesians/Holder-Requestor-Data/blob/main/holder-data-diction
 | Reserve Bank District        | District that institution access                            | TXT         | Chicago, New York      | 
 
 Requestor Data Dictionary Table: <br>
-https://github.com/Silesians/Holder-Requestor-Data/blob/main/requestor-data-dictionary.csv  
+(https://github.com/Silesians/Holder-Requestor-Data/blob/main/requestor-data-dictionary.csv)  
