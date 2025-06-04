@@ -19,7 +19,7 @@ For Each Dataset's data elements: <br>
 - [Data-Dictionary](./Data‐Dictionary)<br>
 
 For Data Update Log: <br>
-- [Data‐Import‐Log](./Data‐Import‐Log)<br>
+- [Data‐Import‐Log](https://github.com/Silesians/Holder-Requestor-Data/blob/main/data_update.log)<br>
 
 Dataset 1: holder-data <br>
 - [holder-data](./Holder‐Dataset)<br>
