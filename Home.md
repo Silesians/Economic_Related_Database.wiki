@@ -8,7 +8,7 @@ The Master Account and Services Database provides comprehensive, searchable info
 
 Financial institutions accessing Reserve Bank financial services can settle transactions either by having their own master account or by using another depository institution's master account.
 
-The Database has two components:
+The Updating Database has two components:
 
 The [Existing Access database](https://www.federalreserve.gov/paymentsystems/master-account-and-services-database-existing-access.htm) consists of financial institutions that have access to Reserve Bank financial services. These institutions either have their own Reserve Bank master account or access Reserve Bank financial services by settling transactions in the master account of another depository institution.
 
@@ -16,9 +16,6 @@ The [Access Requests database](https://www.federalreserve.gov/paymentsystems/mas
 The Federal Reserve Board will update the Database on a quarterly basis.
 
 ## 2. Datasets:
-
-For Archived QBP Time Series Spreadsheets: <br>
-- [Archived QBP Time Series Spreadsheets](./Archived QBP Time Series Spreadsheets)<br>
 
 For Each Dataset's data elements: <br>
 - [Data-Dictionary](./Data‐Dictionary)<br>
@@ -31,4 +28,11 @@ Dataset 1: holder-data <br>
 
 Dataset 2: requestor-data <br>
 - [requestor-data](./Requestor-Dataset)<br>
+
+## 3. QBP spreadsheets:
+
+The Quarterly Banking Profile (QBP) dataset, published by the Federal Deposit Insurance Corporation (FDIC), provides comprehensive financial data on the banking industry. It includes detailed statistics on the performance and condition of insured banks and savings institutions in the United States.
+
+For Archived QBP Time Series Spreadsheets: <br>
+- [Archived QBP Time Series Spreadsheets](./Archived-QBP-Time-Series-Spreadsheets)<br>
 
