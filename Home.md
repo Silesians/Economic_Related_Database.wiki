@@ -40,13 +40,13 @@ For Archived QBP Time Series Spreadsheets: <br>
 
 The dataset is derived from the Federal Deposit Insurance Corporation (FDIC) and focuses on bank deposit information across various counties, such as Autauga in Alabama. Key fields in this dataset include:
 
-Institution Name and ID: Identifiers for the banks.
-Branch Name and Count: Details about individual branches.
-Location Information: State, County, City, ZIP Code, Latitude, and Longitude.
-Financial Data: Deposit Amount, Asset Size, and Banking Market Share.
-Time Period: Year and Quarter, covering trends over six years, particularly from Q4 2018.
-Institution Details: Charter Class, Institution Type, and Parent Company.
-Additional Variables: Total Assets and Institution Class.
+- Institution Name and ID: Identifiers for the banks.
+- Branch Name and Count: Details about individual branches.
+- Location Information: State, County, City, ZIP Code, Latitude, and Longitude.
+- Financial Data: Deposit Amount, Asset Size, and Banking Market Share.
+- Time Period: Year and Quarter, covering trends over six years, particularly from Q4 2018.
+- Institution Details: Charter Class, Institution Type, and Parent Company.
+- Additional Variables: Total Assets and Institution Class.
 
 For Deposit Dataset: <br>
 - [BranchOfficeVariable.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/BranchOfficeVariable.csv)
