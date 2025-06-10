@@ -59,4 +59,18 @@ Geographic Coordinates: Latitude and longitude for precise location mapping.
 Establishment Date: When the branch was opened.
 This dataset is structured to support analysis of deposit trends, branch performance, and regional banking dynamics, providing valuable insights for stakeholders interested in financial services within Autauga County.
 
-For Deposit Dataset: <br>
+For Newest Deposit Dataset: <br>
+- [FDIC_Deposit06-24.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-24.csv)
+<br>
+
+For Historic Deposit Data: <br>
+- [FDIC_Deposit06-23.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-23.csv)
+<br>
+- [FDIC_Deposit06-22.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-22.csv)
+<br>
+- [FDIC_Deposit06-21.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-21.csv)
+<br>
+- [FDIC_Deposit06-20.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-20.csv)
+<br>
+- [FDIC_Deposit06-19.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-19.csv)
+<br>
