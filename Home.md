@@ -38,14 +38,25 @@ For Archived QBP Time Series Spreadsheets: <br>
 
 ## 4. FDIC Deposit Dataset:
 
-The dataset is derived from the Federal Deposit Insurance Corporation (FDIC) and focuses on bank deposit information across various counties, such as Autauga in Alabama. Key fields in this dataset include:
+The dataset focuses on financial metrics related to bank deposits and it can show detail into specific bank or specific county. For example, you can check the deposit amount or total asset amount for banks in Autauga County, Alabama, sourced from FDIC datasets. It provides a comprehensive view of both institutions and their branches, facilitating detailed analysis of banking activities in the region.
 
-- Institution Name and ID: Identifiers for the banks.
-- Branch Name and Count: Details about individual branches.
-- Location Information: State, County, City, ZIP Code, Latitude, and Longitude.
-- Financial Data: Deposit Amount, Asset Size, and Banking Market Share.
-- Time Period: Year and Quarter, covering trends over six years, particularly from Q4 2018.
-- Institution Details: Charter Class, Institution Type, and Parent Company.
-- Additional Variables: Total Assets and Institution Class.
+Key data points in the dataset include:
+
+Institution-Level Information:
+
+Report Year: The year of the report.
+FDIC Certificate Number: Unique identifier for each institution.
+Institution Name: As reported during the data collection period.
+Total Assets and Deposits: Financial metrics indicating the institution’s size and customer base.
+Institution Class and Primary Federal Regulator: Classification and regulatory oversight details.
+Location Details: Including state and zip code.
+Branch-Level Information:
+
+Branch Address and Number: Identifies each branch and its location.
+Branch Deposits: Total deposits held by each branch.
+Service Type and Main Office Flag: Details on the services offered and whether the branch is the main office.
+Geographic Coordinates: Latitude and longitude for precise location mapping.
+Establishment Date: When the branch was opened.
+This dataset is structured to support analysis of deposit trends, branch performance, and regional banking dynamics, providing valuable insights for stakeholders interested in financial services within Autauga County.
 
 For Deposit Dataset: <br>
