@@ -39,7 +39,7 @@ Official Data Definitions: <br>
 
 ## FDIC Deposit Data
 
-## Institution Variables
+- Institution Variables
 
 | Full Name                                  | Dataset Variable Name | Description                                    | Data Type   |
 |--------------------------------------------|-----------------------|------------------------------------------------|-------------|
@@ -54,7 +54,7 @@ Official Data Definitions: <br>
 | State Code                                 | STALP                 | State code of the institution.                 | String      |
 | Zip Code                                   | ZIP                   | Zip code of the institution's location.        | String      |
 
-## Branch Variables
+- Branch Variables
 
 | Full Name                                  | Dataset Variable Name | Description                                    | Data Type   |
 |--------------------------------------------|-----------------------|------------------------------------------------|-------------|
