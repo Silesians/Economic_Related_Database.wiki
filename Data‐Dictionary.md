@@ -73,3 +73,7 @@ Official Data Definitions: <br>
 | Physical Latitude Coordinates (Branch Office) | SIMS_LATITUDE       | Latitude coordinates of the branch location.   | Float       |
 | Physical Longitude Coordinates (Branch Office) | SIMS_LONGITUDE     | Longitude coordinates of the branch location.  | Float       |
 
+Deposit Data Dictionary Table: <br>
+(https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit_Data_Dictionary.csv)
+Official Data Definition: <br>
+(https://banks.data.fdic.gov/bankfind-suite/SOD/customDownload?displayResults=&instType=&institutionType=banks&institutionTypeTimeSeries=&lastYear=2019&locations=&pageNumber=1&reportType=&resultLimit=25&sortField=STNAME&sortOrder=ASC&totalsType=)
