@@ -60,17 +60,17 @@ Establishment Date: When the branch was opened.
 This dataset is structured to support analysis of deposit trends, branch performance, and regional banking dynamics, providing valuable insights for stakeholders interested in financial services within Autauga County.
 
 For Newest Deposit Dataset: <br>
-- [FDIC_Deposit06-24.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-24.csv)
+- [2024 Deposit Dataset](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-24.csv)
 <br>
 
 For Historic Deposit Data: <br>
 - [2023 Deposit Dataset](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-23.csv)
 
-- [FDIC_Deposit06-22.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-22.csv)
+- [2022 Deposit Dataset](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-22.csv)
 
-- [FDIC_Deposit06-21.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-21.csv)
+- [2021 Deposit Dataset](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-21.csv)
 
-- [FDIC_Deposit06-20.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-20.csv)
+- [2020 Deposit Dataset](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-20.csv)
 
-- [FDIC_Deposit06-19.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-19.csv)
+- [2019 Deposit Dataset](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit06-19.csv)
 
