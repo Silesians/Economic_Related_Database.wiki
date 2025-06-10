@@ -49,6 +49,3 @@ The dataset is derived from the Federal Deposit Insurance Corporation (FDIC) and
 - Additional Variables: Total Assets and Institution Class.
 
 For Deposit Dataset: <br>
-- [BranchOfficeVariable.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/BranchOfficeVariable.csv)
-- [InstitutionsBranch.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/InstitutionsBranch.csv)
-- [MandateData.csv](https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/MandateData.csv)
