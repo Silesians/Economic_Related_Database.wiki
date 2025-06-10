@@ -75,5 +75,6 @@ Official Data Definitions: <br>
 
 Deposit Data Dictionary Table: <br>
 (https://github.com/Silesians/Holder-Requestor-Data/blob/main/FDIC%20Deposit%20Dataset/FDIC_Deposit_Data_Dictionary.csv)
+<br>
 Official Data Definition: <br>
 (https://banks.data.fdic.gov/bankfind-suite/SOD/customDownload?displayResults=&instType=&institutionType=banks&institutionTypeTimeSeries=&lastYear=2019&locations=&pageNumber=1&reportType=&resultLimit=25&sortField=STNAME&sortOrder=ASC&totalsType=)
